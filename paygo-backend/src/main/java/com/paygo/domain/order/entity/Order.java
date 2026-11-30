@@ -30,4 +30,7 @@ public class Order {
 
     @Column(nullable = false)
     private Long discount; // 할인된 금액
+
+    @Column(nullable = false)
+    private Long totalPrice; // "할인까지 적용된" 총 금액 - 사용자 개인이 사용한 쿠폰까지 적용된 금액 저장
 }
