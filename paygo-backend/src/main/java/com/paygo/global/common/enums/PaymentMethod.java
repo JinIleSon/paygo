@@ -1,4 +1,4 @@
-package com.paygo.domain.wallet.entity;
+package com.paygo.global.common.enums;
 
 public enum PaymentMethod {
     PAYGO,
