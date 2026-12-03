@@ -4,6 +4,7 @@ import com.paygo.domain.order.entity.Order;
 import com.paygo.domain.settlement.entity.Settlement;
 import com.paygo.domain.user.entity.User;
 import com.paygo.global.common.BaseTimeEntity;
+import com.paygo.global.common.enums.PaymentMethod;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
 import lombok.Getter;
