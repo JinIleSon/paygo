@@ -36,4 +36,7 @@ public class Items extends BaseTimeEntity {
 
     @Column(nullable = false, length = 20)
     private String color;
+
+    @Column(nullable = false)
+    private Long price;
 }
