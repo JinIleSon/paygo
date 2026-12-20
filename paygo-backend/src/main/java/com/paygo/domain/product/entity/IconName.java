@@ -1,4 +1,4 @@
-package com.paygo.global.common.enums;
+package com.paygo.domain.product.entity;
 
 public enum IconName {
     ICON_SHOE,
