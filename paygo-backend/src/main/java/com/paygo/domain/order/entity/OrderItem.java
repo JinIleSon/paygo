@@ -30,20 +30,17 @@ public class OrderItem extends BaseTimeEntity {
     @JoinColumn(name = "product_id", nullable = false)
     private Product product;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "product_name", nullable = false)
-    private Product productName;
+    @Column(nullable = false)
+    private String productName;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "size",  nullable = false)
-    private ProductSize size;
+    @Column(nullable = false)
+    private Long size;
 
     @Column(nullable = false, length = 20)
     private String color;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "price",  nullable = false)
-    private Product price; // 개당 할인된 금액 스냅샷
+    @Column(nullable = false)
+    private Long price; // 개당 할인된 금액 스냅샷
 
     @Column(nullable = false)
     private Long count;
@@ -52,12 +49,10 @@ public class OrderItem extends BaseTimeEntity {
     @Column(nullable = false)
     private IconName iconName;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "item_bg", nullable = false)
-    private Product itemBg;
+    @Column(nullable = false, length = 20)
+    private String itemBg;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "item_text", nullable = false)
-    private Product itemText;
+    @Column(nullable = false, length = 30)
+    private String itemText;
 
 }
