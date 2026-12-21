@@ -2,7 +2,6 @@ package com.paygo.domain.order.entity;
 
 import com.paygo.domain.product.entity.IconName;
 import com.paygo.domain.product.entity.Product;
-import com.paygo.domain.product.entity.ProductSize;
 import com.paygo.global.common.BaseTimeEntity;
 import jakarta.persistence.*;
 import lombok.AccessLevel;
@@ -12,7 +11,7 @@ import lombok.NoArgsConstructor;
 @Entity
 @Table(
         name = "order_items",
-        uniqueConstraints = @UniqueConstraint( columnNames = { "id", "order_id", "product_id" })
+        uniqueConstraints = @UniqueConstraint( columnNames = { "order_id", "product_id", "size", "color" })
 )
 @Getter
 @NoArgsConstructor(access = AccessLevel.PROTECTED)
